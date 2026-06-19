@@ -1,0 +1,6 @@
+.pio/
+build/
+.vscode/
+*.o
+*.elf
+*.bin
